@@ -2036,6 +2036,12 @@
     "max_output_tokens": 393216,
     "max_tokens": 393216,
     "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 2.2e-08,
+      "hours_utc": "14:00-00:00",
+      "input_cost_per_token": 2.2e-07,
+      "output_cost_per_token": 6.6e-07
+    },
     "output_cost_per_token": 4e-07,
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supports_function_calling": true,
@@ -2153,6 +2159,26 @@
     "supports_tool_choice": true,
     "supports_vision": false
   },
+  "deepseek-v4-pro-0813": {
+    "cache_read_input_token_cost": 1.32e-07,
+    "input_cost_per_token": 1.32e-06,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 393216,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 6.6e-08,
+      "hours_utc": "14:00-00:00",
+      "input_cost_per_token": 6.6e-07,
+      "output_cost_per_token": 1.98e-06
+    },
+    "output_cost_per_token": 3.96e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
   "deepseek-v4.1-flash": {
     "cache_read_input_token_cost": 7e-08,
     "input_cost_per_token": 1.7e-07,
@@ -2175,6 +2201,28 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "deepseek-v4.1-flash-1017": {
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3e-07,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 393216,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 3e-09,
+      "hours_utc": "14:00-00:00",
+      "input_cost_per_token": 1.5e-07,
+      "output_cost_per_token": 6e-07
+    },
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true
   },
@@ -5637,6 +5685,64 @@
     "output_cost_per_token_batches": 3.75e-06,
     "output_cost_per_token_flex": 3.75e-06,
     "output_cost_per_token_priority": 1.35e-05,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.014,
+      "search_context_size_low": 0.014,
+      "search_context_size_medium": 0.014
+    },
+    "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/v1/images/generations",
+      "/v1/images/edits",
+      "/v1/batch"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supported_output_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": false,
+    "supports_minimal_reasoning_effort": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": false,
+    "supports_system_messages": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "web_search_billing_unit": "per_query"
+  },
+  "gemini-nano-banana-3": {
+    "cache_read_input_token_cost": 1.5e-07,
+    "cache_read_input_token_cost_batches": 7.5e-08,
+    "cache_read_input_token_cost_priority": 2.7e-07,
+    "input_cost_per_image": 0.00168,
+    "input_cost_per_token": 1.5e-06,
+    "input_cost_per_token_batches": 7.5e-07,
+    "input_cost_per_token_priority": 2.7e-06,
+    "litellm_provider": "vertex_ai-language-models",
+    "max_input_tokens": 131072,
+    "max_output_tokens": 65536,
+    "mode": "image_generation",
+    "output_cost_per_image": 0.0336,
+    "output_cost_per_image_token": 3e-05,
+    "output_cost_per_image_token_batches": 1.5e-05,
+    "output_cost_per_image_token_priority": 5.4e-05,
+    "output_cost_per_token": 7.5e-06,
+    "output_cost_per_token_batches": 3.75e-06,
+    "output_cost_per_token_priority": 1.35e-05,
+    "reasoning_effort_levels": [
+      "none",
+      "minimal",
+      "medium",
+      "high"
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -15272,6 +15378,61 @@
     "supports_web_search": true,
     "supports_xhigh_reasoning_effort": true
   },
+  "muse-ember-1.1": {
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "meta",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 524288,
+    "metadata": {
+      "notes": "Muse Ember 1.1 is free on Meta Model API from December 8 until 11:59pm Pacific Time on December 15, 2026, so the token costs are 0 until then. From December 16, 2026 the regular rates apply: input $0.07, cached input $0.002, and output $0.35 per 1M tokens, at any context length."
+    },
+    "mode": "chat",
+    "output_cost_per_token": 0.0,
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 2e-09,
+        "effective_at": "2026-12-16T08:00:00Z",
+        "input_cost_per_token": 7e-08,
+        "output_cost_per_token": 3.5e-07,
+        "source": "https://dev.meta.ai/docs/pricing-rate-limits"
+      }
+    ],
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.0025,
+      "search_context_size_low": 0.0025,
+      "search_context_size_medium": 0.0025
+    },
+    "source": "https://dev.meta.ai/docs/pricing-rate-limits",
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/v1/responses",
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_minimal_reasoning_effort": true,
+    "supports_none_reasoning_effort": false,
+    "supports_parallel_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "supports_xhigh_reasoning_effort": true
+  },
   "muse-image-1.0": {
     "litellm_provider": "meta",
     "mode": "image_generation",
@@ -16202,6 +16363,7 @@
     "mode": "chat",
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "tiered_pricing": [
@@ -16291,6 +16453,7 @@
     ]
   },
   "qwen-max": {
+    "cache_read_input_token_cost": 3.2e-07,
     "input_cost_per_token": 1.6e-06,
     "litellm_provider": "dashscope",
     "max_input_tokens": 30720,
@@ -16300,6 +16463,7 @@
     "output_cost_per_token": 6.4e-06,
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true
   },
@@ -16316,8 +16480,35 @@
     "output_cost_per_token": 1.2e-06,
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 5e-07,
+        "cache_read_input_token_cost": 8e-08,
+        "explicit_cache_read_input_token_cost": 4e-08,
+        "input_cost_per_token": 4e-07,
+        "output_cost_per_reasoning_token": 4e-06,
+        "output_cost_per_token": 1.2e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.5e-06,
+        "cache_read_input_token_cost": 2.4e-07,
+        "explicit_cache_read_input_token_cost": 1.2e-07,
+        "input_cost_per_token": 1.2e-06,
+        "output_cost_per_reasoning_token": 1.2e-05,
+        "output_cost_per_token": 3.6e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
   },
   "qwen-plus-2025-01-25": {
     "input_cost_per_token": 4e-07,
@@ -16401,6 +16592,34 @@
     "supports_function_calling": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 4e-07,
+        "output_cost_per_reasoning_token": 4e-06,
+        "output_cost_per_token": 1.2e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 1.2e-06,
+        "output_cost_per_reasoning_token": 1.2e-05,
+        "output_cost_per_token": 3.6e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen-plus-2025-12-01": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 997952,
+    "max_output_tokens": 32768,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_reasoning": true,
     "tiered_pricing": [
       {
         "input_cost_per_token": 4e-07,
@@ -16527,6 +16746,7 @@
     "mode": "chat",
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "tiered_pricing": [
@@ -16926,6 +17146,7 @@
     "mode": "chat",
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "supports_vision": true,
@@ -16986,6 +17207,37 @@
     "supports_vision": true,
     "supports_web_search": true
   },
+  "qwen3.5-flash": {
+    "cache_creation_input_token_cost": 1.25e-07,
+    "explicit_cache_read_input_token_cost": 1e-08,
+    "input_cost_per_token": 1e-07,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 4e-07,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "qwen3.5-flash-2026-02-23": {
+    "input_cost_per_token": 1e-07,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 4e-07,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
   "qwen3.5-plus": {
     "litellm_provider": "dashscope",
     "max_input_tokens": 991808,
@@ -16994,6 +17246,7 @@
     "mode": "chat",
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "supports_vision": true,
@@ -17007,6 +17260,71 @@
         ]
       },
       {
+        "input_cost_per_token": 5e-07,
+        "output_cost_per_token": 3e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen3.5-plus-2026-02-15": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 4e-07,
+        "output_cost_per_token": 2.4e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 5e-07,
+        "output_cost_per_token": 3e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen3.5-plus-2026-04-20": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 5e-07,
+        "explicit_cache_read_input_token_cost": 4e-08,
+        "input_cost_per_token": 4e-07,
+        "output_cost_per_token": 2.4e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 6.25e-07,
+        "explicit_cache_read_input_token_cost": 5e-08,
         "input_cost_per_token": 5e-07,
         "output_cost_per_token": 3e-06,
         "range": [
@@ -17046,6 +17364,71 @@
     "supports_vision": true,
     "supports_web_search": true
   },
+  "qwen3.6-flash": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.125e-07,
+        "explicit_cache_read_input_token_cost": 2.5e-08,
+        "input_cost_per_token": 2.5e-07,
+        "output_cost_per_token": 1.5e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.25e-06,
+        "explicit_cache_read_input_token_cost": 1e-07,
+        "input_cost_per_token": 1e-06,
+        "output_cost_per_token": 4e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen3.6-flash-2026-04-16": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 2.5e-07,
+        "output_cost_per_token": 1.5e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 1e-06,
+        "output_cost_per_token": 4e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
   "qwen3.6-max-preview": {
     "cache_creation_input_token_cost": 1.585e-06,
     "cache_read_input_token_cost": 1.268e-07,
@@ -17062,6 +17445,167 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_web_search": true
+  },
+  "qwen3.6-plus": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 6.25e-07,
+        "explicit_cache_read_input_token_cost": 5e-08,
+        "input_cost_per_token": 5e-07,
+        "output_cost_per_token": 3e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 2.5e-06,
+        "explicit_cache_read_input_token_cost": 2e-07,
+        "input_cost_per_token": 2e-06,
+        "output_cost_per_token": 6e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen3.6-plus-2026-04-02": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 5e-07,
+        "output_cost_per_token": 3e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 2e-06,
+        "output_cost_per_token": 6e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen3.7-flash": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.75e-08,
+        "cache_read_input_token_cost": 6e-09,
+        "explicit_cache_read_input_token_cost": 3e-09,
+        "input_cost_per_token": 3e-08,
+        "output_cost_per_token": 1.3e-07,
+        "range": [
+          0,
+          32000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.25e-07,
+        "cache_read_input_token_cost": 2e-08,
+        "explicit_cache_read_input_token_cost": 1e-08,
+        "input_cost_per_token": 1e-07,
+        "output_cost_per_token": 4e-07,
+        "range": [
+          32000.0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 2.5e-07,
+        "cache_read_input_token_cost": 4e-08,
+        "explicit_cache_read_input_token_cost": 2e-08,
+        "input_cost_per_token": 2e-07,
+        "output_cost_per_token": 8e-07,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen3.7-flash-2026-07-15": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.75e-08,
+        "cache_read_input_token_cost": 6e-09,
+        "explicit_cache_read_input_token_cost": 3e-09,
+        "input_cost_per_token": 3e-08,
+        "output_cost_per_token": 1.3e-07,
+        "range": [
+          0,
+          32000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.25e-07,
+        "cache_read_input_token_cost": 2e-08,
+        "explicit_cache_read_input_token_cost": 1e-08,
+        "input_cost_per_token": 1e-07,
+        "output_cost_per_token": 4e-07,
+        "range": [
+          32000.0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 2.5e-07,
+        "cache_read_input_token_cost": 4e-08,
+        "explicit_cache_read_input_token_cost": 2e-08,
+        "input_cost_per_token": 2e-07,
+        "output_cost_per_token": 8e-07,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
   },
   "qwen3.7-max": {
     "cache_creation_input_token_cost": 3.125e-06,
@@ -17080,6 +17624,40 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true
+  },
+  "qwen3.7-max-2026-05-20": {
+    "cache_creation_input_token_cost": 3.125e-06,
+    "cache_read_input_token_cost": 5e-07,
+    "explicit_cache_read_input_token_cost": 2.5e-07,
+    "input_cost_per_token": 2.5e-06,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 7.5e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "qwen3.7-max-2026-06-08": {
+    "cache_creation_input_token_cost": 3.125e-06,
+    "cache_read_input_token_cost": 5e-07,
+    "explicit_cache_read_input_token_cost": 2.5e-07,
+    "input_cost_per_token": 2.5e-06,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 7.5e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
   },
   "qwen3.7-plus": {
     "cache_creation_input_token_cost": 3.525e-07,
@@ -17111,6 +17689,43 @@
       },
       {
         "cache_read_input_token_cost": 2.4e-07,
+        "input_cost_per_token": 1.2e-06,
+        "output_cost_per_token": 4.8e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen3.7-plus-2026-05-26": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 5e-07,
+        "cache_read_input_token_cost": 8e-08,
+        "explicit_cache_read_input_token_cost": 4e-08,
+        "input_cost_per_token": 4e-07,
+        "output_cost_per_token": 1.6e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.5e-06,
+        "cache_read_input_token_cost": 2.4e-07,
+        "explicit_cache_read_input_token_cost": 1.2e-07,
         "input_cost_per_token": 1.2e-06,
         "output_cost_per_token": 4.8e-06,
         "range": [
