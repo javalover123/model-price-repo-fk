@@ -15622,6 +15622,8 @@
   },
   "muse-spark-1.2-contributor": {
     "cache_read_input_token_cost": 2e-09,
+    "deprecation_date": "2026-12-16",
+    "deprecation_source": "https://dev.meta.ai/docs/pricing-rate-limits.md",
     "input_cost_per_token": 1e-07,
     "litellm_provider": "meta",
     "max_input_tokens": 1048576,
@@ -15635,6 +15637,7 @@
       "search_context_size_medium": 0.0025
     },
     "source": "https://ai.developer.meta.com/docs/pricing-rate-limits",
+    "successor_model": "meta/muse-spark-1.2",
     "supported_endpoints": [
       "/v1/chat/completions",
       "/v1/responses",
@@ -15704,6 +15707,8 @@
   },
   "muse-spark-1.3-contributor": {
     "cache_read_input_token_cost": 2e-09,
+    "deprecation_date": "2026-12-16",
+    "deprecation_source": "https://dev.meta.ai/docs/pricing-rate-limits.md",
     "input_cost_per_token": 1e-07,
     "litellm_provider": "meta",
     "max_input_tokens": 1048576,
@@ -15717,6 +15722,7 @@
       "search_context_size_medium": 0.0025
     },
     "source": "https://ai.developer.meta.com/docs/pricing-rate-limits",
+    "successor_model": "meta/muse-spark-1.3",
     "supported_endpoints": [
       "/v1/chat/completions",
       "/v1/responses",
