@@ -2594,7 +2594,15 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "reasoning.effort",
+      "reasoning.enabled",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "deepseek-v4.1-flash-1017": {
     "cache_read_input_token_cost": 6e-09,
